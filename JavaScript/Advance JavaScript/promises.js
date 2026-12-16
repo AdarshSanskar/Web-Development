@@ -7,9 +7,10 @@ function fetchData() {
       } else {
         rejcet("Error fetching data");
       }
-    }, 4000);
+    }, 3000);
   });
 }
 
-let responce = fetchData();
-console.log(responce);
+fetchData()
+  .then((data) => console.log(data))
+  .catch((error) => console.log(error));
