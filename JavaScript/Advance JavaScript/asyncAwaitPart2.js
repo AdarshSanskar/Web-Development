@@ -32,5 +32,5 @@ async function getBlogData() {
     console.error("Error fetching Blog Data", error);
   }
 }
-
+  
 getBlogData();
